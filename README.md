@@ -6,7 +6,7 @@ Building **real-time Computer-Use Agent (CUA) runtimes**, **observation-bound ex
 
 ## Featured Open Source
 
-> **[1-Click Live Browser Playgrounds → SkyGate `v0.8.0`](https://ginio15.github.io/skygate/) ([PyPI](https://pypi.org/project/skygate/)) · [SkySandbox `v0.2.0`](https://ginio15.github.io/skysandbox/) · [2026 CUA Atlas Explorer](https://ginio15.github.io/cua-architecture-atlas/)** — Test observation-bound safety gating, Skydive Guidance HUDs, transactional Firecracker microVM rollback, and the 2026 CUA architecture matrix with zero install (`pip install skygate` / `uvx skygate quickstart`).
+> **[1-Click Live Browser Playgrounds → SkyGate `v0.8.0`](https://ginio15.github.io/skygate/) ([PyPI](https://pypi.org/project/skygate/) · [GitHub Marketplace](https://github.com/marketplace/actions/skygate-computer-use-safety-replay-gate)) · [SkySandbox `v0.2.0`](https://ginio15.github.io/skysandbox/) · [2026 CUA Atlas Explorer](https://ginio15.github.io/cua-architecture-atlas/)** — Test observation-bound safety gating, Skydive Guidance HUDs, transactional Firecracker microVM rollback, and the 2026 CUA architecture matrix with zero install (`pip install skygate` / `uvx skygate quickstart`).
 
 | Repository | Stack | Core Primitives |
 |---|---|---|
